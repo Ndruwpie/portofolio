@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drupadi Ginaris Shantanu — Software Engineer &amp; Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fixed Navbar -->
+  <header class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo" aria-label="Drupadi Home">
+      <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path
+          d="M16 3C11 9 7 14.5 7 20C7 24.97 11.03 29 16 29C20.97 29 25 24.97 25 20C25 14.5 21 9 16 3Z"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linejoin="round"
+        />
+        <path d="M16 10V29" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+      </svg>
+      <span class="nav-brand">DRUPADI GINARIS SHANTANU</span>
+    </a>
+
+    <button class="nav-menu-btn" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Slide-out Navigation Drawer -->
+  <div class="nav-drawer" id="navDrawer" aria-hidden="true">
+    <div class="nav-drawer-backdrop" id="drawerBackdrop"></div>
+    <nav class="nav-drawer-panel">
+      <button class="drawer-close" id="drawerClose" aria-label="Close menu">&times;</button>
+      <p class="eyebrow">NAVIGATION</p>
+      <ul class="drawer-links">
+        <li><a href="#hero" class="drawer-link">Home</a></li>
+        <li><a href="#projects" class="drawer-link">Projects</a></li>
+        <li><a href="#about" class="drawer-link">About &amp; Skills</a></li>
+        <li><a href="#experience" class="drawer-link">Experience &amp; Awards</a></li>
+        <li><a href="#contact" class="drawer-link">Contact</a></li>
+      </ul>
+      <div class="drawer-footer">
+        <a href="mailto:drupadiginarisshantanu@gmail.com" class="spaced-cta">G e t &nbsp; i n &nbsp; T o u c h</a>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" id="heroBg">
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <svg class="hero-mountains" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true">
+          <path
+            d="M0,420 L180,310 L360,390 L560,220 L760,350 L960,190 L1180,330 L1340,260 L1440,310 L1440,600 L0,600 Z"
+            fill="rgba(167, 139, 250, 0.22)"
+          />
+          <path
+            d="M0,490 L220,380 L420,450 L680,300 L900,430 L1120,290 L1320,410 L1440,360 L1440,600 L0,600 Z"
+            fill="rgba(221, 214, 254, 0.45)"
+          />
+          <path
+            d="M0,540 L260,470 L520,530 L780,440 L1060,520 L1300,460 L1440,510 L1440,600 L0,600 Z"
+            fill="#faf8ff"
+          />
+        </svg>
+      </div>
+
+      <div class="hero-portrait reveal" style="--delay: 160ms;">
+        <div class="portrait-frame">
+          <img src="assets/profile.jpg" alt="Drupadi Ginaris Shantanu at DevFest Cloud Jakarta 2026" />
+          <span class="portrait-tag">DEVFEST CLOUD JAKARTA 2026</span>
+        </div>
+      </div>
+
+      <div class="container hero-split">
+        <div class="hero-content">
+          <p class="eyebrow reveal" style="--delay: 0ms;">SOFTWARE ENGINEERING TECHNOLOGY • POLITEKNIK ASTRA</p>
+          <h1 class="hero-title reveal" style="--delay: 90ms;">
+            Drupadi<br /><span class="hero-accent">Ginaris<br />Shantanu.</span>
+          </h1>
+          <p class="hero-subtitle reveal" style="--delay: 180ms;">
+            Astra Scholarship awardee &amp; Politeknik Astra Outstanding Student (Pilmapres) candidate.
+            Building full-stack web platforms, mobile applications, and machine learning solutions.
+          </p>
+          <div class="hero-actions reveal" style="--delay: 270ms;">
+            <a href="#projects" class="spaced-cta">E x p l o r e &nbsp; P r o j e c t s</a>
+          </div>
+          <div class="hero-rating reveal" style="--delay: 360ms;">
+            <span class="rating-score">GPA 3.87 / 4.00</span>
+            <span class="rating-divider">—</span>
+            <span class="rating-text">Full-Stack • Mobile • Machine Learning</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee-strip" aria-hidden="true">
+        <div class="marquee-track">
+          <span>✱ FULL-STACK DEVELOPER</span>
+          <span>✱ MOBILE &amp; ML ENGINEER</span>
+          <span>✱ GPA 3.87 / 4.00</span>
+          <span>✱ POLITEKNIK ASTRA</span>
+          <span>✱ FULL-STACK DEVELOPER</span>
+          <span>✱ MOBILE &amp; ML ENGINEER</span>
+          <span>✱ GPA 3.87 / 4.00</span>
+          <span>✱ POLITEKNIK ASTRA</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. About & Technical Skills -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="practices-top reveal">
+          <div>
+            <p class="eyebrow">ABOUT ME</p>
+            <h2>Who I Am</h2>
+          </div>
+          <div class="practices-intro">
+            <p>
+              Born in Surakarta (2006), I am pursuing a Bachelor of Applied Science in Software
+              Engineering Technology at Politeknik Astra (GPA 3.87/4.00). I combine technical
+              execution with leadership as Secretary of HIMMA RPL and coordinator of campus-wide
+              tech events.
+            </p>
+          </div>
+        </div>
+
+        <div class="amenities-grid">
+          <div class="amenity-item reveal" style="--delay: 0ms;">
+            <span class="amenity-icon">✦</span>
+            <h4>Languages</h4>
+            <p>Python, C, C#, JavaScript, PHP</p>
+          </div>
+          <div class="amenity-item reveal" style="--delay: 60ms;">
+            <span class="amenity-icon">◈</span>
+            <h4>Web &amp; Mobile</h4>
+            <p>React, Next.js, Django, React Native, Expo, Firebase</p>
+          </div>
+          <div class="amenity-item reveal" style="--delay: 120ms;">
+            <span class="amenity-icon">❋</span>
+            <h4>ML &amp; Data</h4>
+            <p>Scikit-learn, XGBoost, Pandas, NumPy, Matplotlib, Seaborn</p>
+          </div>
+          <div class="amenity-item reveal" style="--delay: 180ms;">
+            <span class="amenity-icon">△</span>
+            <h4>Cloud &amp; Security</h4>
+            <p>Microsoft Azure, VMs, Fortinet NSE 1–3, Network Security</p>
+          </div>
+          <div class="amenity-item reveal" style="--delay: 240ms;">
+            <span class="amenity-icon">◯</span>
+            <h4>Database &amp; Tools</h4>
+            <p>MySQL, Git, GitHub, Unity, Postman, VS Code</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Featured Project (Multi-Photo Gallery) + Other Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2>Featured Projects</h2>
+        </div>
+
+        <!-- Featured Project: absen.co.id with 5-photo interactive gallery -->
+        <article class="featured-project reveal" data-gallery="absen">
+          <div class="gallery-wrapper">
+            <div class="gallery-main">
+              <img
+                src="assets/projects/absen/1.jpg"
+                alt="absen.co.id - Performa Karyawan"
+                class="gallery-active-img"
+                id="absenMainImg"
+              />
+              <button class="gallery-nav prev" type="button" aria-label="Previous photo">&#8592;</button>
+              <button class="gallery-nav next" type="button" aria-label="Next photo">&#8594;</button>
+              <button class="gallery-zoom" type="button" aria-label="View full screen">⤢</button>
+              <span class="gallery-counter">1 / 5</span>
+            </div>
+
+            <div class="gallery-thumbs" role="tablist" aria-label="absen.co.id screenshots">
+              <button class="thumb active" type="button" data-index="0" data-src="assets/projects/absen/1.jpg" data-caption="Performa Karyawan &amp; Sorotan Kehadiran">
+                <img src="assets/projects/absen/1.jpg" alt="Performa Karyawan" />
+              </button>
+              <button class="thumb" type="button" data-index="1" data-src="assets/projects/absen/2.jpg" data-caption="Owner Dashboard — Ringkasan Kehadiran &amp; Jam Kerja">
+                <img src="assets/projects/absen/2.jpg" alt="Owner Dashboard" />
+              </button>
+              <button class="thumb" type="button" data-index="2" data-src="assets/projects/absen/3.jpg" data-caption="Login Portal — Multi-Role Authentication">
+                <img src="assets/projects/absen/3.jpg" alt="Login Portal" />
+              </button>
+              <button class="thumb" type="button" data-index="3" data-src="assets/projects/absen/4.jpg" data-caption="Dashboard Penyedia Platform — Analytics &amp; Revenue">
+                <img src="assets/projects/absen/4.jpg" alt="Dashboard Penyedia Platform" />
+              </button>
+              <button class="thumb" type="button" data-index="4" data-src="assets/projects/absen/5.jpg" data-caption="Laporan &amp; Filter Jadwal Karyawan">
+                <img src="assets/projects/absen/5.jpg" alt="Laporan Karyawan" />
+              </button>
+            </div>
+            <p class="gallery-caption" id="absenCaption">Performa Karyawan &amp; Sorotan Kehadiran</p>
+          </div>
+
+          <div class="project-details">
+            <div class="pill-group">
+              <span class="pill">FREELANCE • INDOSKY TECH</span>
+              <span class="pill">JAN 2026 – PRESENT</span>
+            </div>
+            <h3>absen.co.id — Attendance &amp; HR Platform</h3>
+            <p>
+              Designed and developed full-stack web applications for client-based projects on the
+              <strong>absen.co.id</strong> platform—including backend API development, multi-role
+              dashboards (Platform Provider, Owner, HR, Employee), attendance analytics, and system
+              optimization.
+            </p>
+            <ul class="project-highlights">
+              <li>Multi-role analytics &amp; real-time attendance tracking</li>
+              <li>Scalable REST API &amp; database optimization</li>
+              <li>Interactive charts, reports &amp; shift management</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Featured Project 2: ESSA Mobile with multi-photo gallery -->
+        <article class="featured-project reveal" data-gallery="essa">
+          <div class="gallery-wrapper">
+            <div class="gallery-main gallery-main-mobile">
+              <img
+                src="Beranda/Screenshot 2026-06-19 135215.png"
+                alt="ESSA Mobile - Beranda"
+                class="gallery-active-img"
+              />
+              <button class="gallery-nav prev" type="button" aria-label="Previous photo">&#8592;</button>
+              <button class="gallery-nav next" type="button" aria-label="Next photo">&#8594;</button>
+              <button class="gallery-zoom" type="button" aria-label="View full screen">⤢</button>
+              <span class="gallery-counter">1 / 4</span>
+            </div>
+
+            <div class="gallery-thumbs gallery-thumbs-4" role="tablist" aria-label="ESSA Mobile screenshots">
+              <button class="thumb active" type="button" data-src="Beranda/Screenshot 2026-06-19 135215.png" data-caption="Beranda — Dashboard Utama ESSA Mobile">
+                <img src="Beranda/Screenshot 2026-06-19 135215.png" alt="Beranda" />
+              </button>
+              <button class="thumb" type="button" data-src="Absensi/Screenshot 2026-06-21 175359.png" data-caption="Absensi — Check-In &amp; Lokasi">
+                <img src="Absensi/Screenshot 2026-06-21 175359.png" alt="Absensi" />
+              </button>
+              <button class="thumb" type="button" data-src="Approval Digital/Ruangan/Screenshot 2026-06-21 175218.png" data-caption="Approval Digital — Peminjaman Ruangan">
+                <img src="Approval Digital/Ruangan/Screenshot 2026-06-21 175218.png" alt="Approval Digital" />
+              </button>
+              <button class="thumb" type="button" data-src="Layanan Pengaduan/Screenshot 2026-06-19 141934.png" data-caption="Ticketing &amp; Layanan Pengaduan — Buat &amp; Pantau Tiket">
+                <img src="Layanan Pengaduan/Screenshot 2026-06-19 141934.png" alt="Ticketing" />
+              </button>
+            </div>
+            <p class="gallery-caption">Beranda — Dashboard Utama ESSA Mobile</p>
+          </div>
+
+          <div class="project-details">
+            <div class="pill-group">
+              <span class="pill">MOBILE • POLITEKNIK ASTRA</span>
+              <span class="pill">FEB – OCT 2026</span>
+            </div>
+            <h3>ESSA Mobile — Employee Self-Service</h3>
+            <p>
+              Mobile Employee Self-Service application built with <strong>React Native &amp; Expo</strong>,
+              featuring user authentication, REST API integration, and Firebase Cloud Messaging (FCM)
+              for real-time push notifications.
+            </p>
+            <ul class="project-highlights">
+              <li>Beranda, Absensi, Profil &amp; Riwayat aktivitas</li>
+              <li>Approval Digital (Cuti, IMP, Kehadiran, Ruangan)</li>
+              <li>Layanan Pengaduan &amp; notifikasi real-time via FCM</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Featured Project 3: Custom Boneka with 5-photo gallery -->
+        <article class="featured-project reveal" data-gallery="boneka">
+          <div class="gallery-wrapper">
+            <div class="gallery-main">
+              <img
+                src="assets/projects/boneka/1.jpg"
+                alt="Custom Boneka - Landing &amp; Sign In"
+                class="gallery-active-img"
+              />
+              <button class="gallery-nav prev" type="button" aria-label="Previous photo">&#8592;</button>
+              <button class="gallery-nav next" type="button" aria-label="Next photo">&#8594;</button>
+              <button class="gallery-zoom" type="button" aria-label="View full screen">⤢</button>
+              <span class="gallery-counter">1 / 5</span>
+            </div>
+
+            <div class="gallery-thumbs" role="tablist" aria-label="Custom Boneka screenshots">
+              <button class="thumb active" type="button" data-src="assets/projects/boneka/1.jpg" data-caption="Kustom Boneka — Halaman Utama (Sign In / Sign Up)">
+                <img src="assets/projects/boneka/1.jpg" alt="Kustom Boneka Home" />
+              </button>
+              <button class="thumb" type="button" data-src="assets/projects/boneka/2.jpg" data-caption="Pemesanan — Custom Boneka, Aksesoris &amp; Status Pembayaran">
+                <img src="assets/projects/boneka/2.jpg" alt="Pemesanan" />
+              </button>
+              <button class="thumb" type="button" data-src="assets/projects/boneka/3.jpg" data-caption="Laporan — Data Penjualan Boneka &amp; Aksesoris">
+                <img src="assets/projects/boneka/3.jpg" alt="Laporan" />
+              </button>
+              <button class="thumb" type="button" data-src="assets/projects/boneka/4.jpg" data-caption="Menu Admin — Manajemen Data Admin">
+                <img src="assets/projects/boneka/4.jpg" alt="Admin" />
+              </button>
+              <button class="thumb" type="button" data-src="assets/projects/boneka/5.jpg" data-caption="Menu Manager — Input &amp; Kelola Data Manajer">
+                <img src="assets/projects/boneka/5.jpg" alt="Manager" />
+              </button>
+            </div>
+            <p class="gallery-caption">Kustom Boneka — Halaman Utama (Sign In / Sign Up)</p>
+          </div>
+
+          <div class="project-details">
+            <div class="pill-group">
+              <span class="pill">HKI REGISTERED • 000979287</span>
+              <span class="pill">NOV 2024 – JAN 2025</span>
+            </div>
+            <h3>“Custom Boneka” Online Shop System</h3>
+            <p>
+              E-commerce system built in <strong>C Language</strong> for custom doll &amp; accessory
+              ordering, featuring multi-role menus (Customer, Admin, Manager), transaction handling,
+              and automated sales reporting—officially registered as Intellectual Property (HKI).
+            </p>
+            <ul class="project-highlights">
+              <li>Custom doll &amp; accessory ordering with timezone &amp; payment status</li>
+              <li>Role-based console UI (Admin, Manager, Customer)</li>
+              <li>Sales &amp; stock reporting (HKI Reg. 000979287)</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Featured Project 4: Academic Performance Prediction -->
+        <article class="featured-project reveal" data-gallery="academic">
+          <div class="gallery-wrapper">
+            <div class="gallery-main gallery-main-mobile">
+              <img
+                src="assets/projects/academic/1.png"
+                alt="Dashboard Profiling K-Means - Academic Performance Prediction"
+                class="gallery-active-img"
+              />
+              <button class="gallery-zoom" type="button" aria-label="View full screen">⤢</button>
+              <span class="gallery-counter">1 / 1</span>
+            </div>
+
+            <div class="gallery-thumbs" style="display: none;">
+              <button class="thumb active" type="button" data-src="assets/projects/academic/1.png" data-caption="Dashboard Profiling K-Means — Analisis Profil Akademik Mahasiswa">
+                <img src="assets/projects/academic/1.png" alt="Dashboard Profiling K-Means" />
+              </button>
+            </div>
+            <p class="gallery-caption">Dashboard Profiling K-Means — Analisis Profil Akademik Mahasiswa (klik gambar untuk zoom)</p>
+          </div>
+
+          <div class="project-details">
+            <div class="pill-group">
+              <span class="pill">MACHINE LEARNING • IPR PENDING</span>
+              <span class="pill">FEB – DEC 2026</span>
+            </div>
+            <h3>Academic Performance Prediction</h3>
+            <p>
+              Machine learning &amp; K-Means clustering dashboard built for Politeknik Astra to
+              profile student academic performance across cohorts—featuring Excel upload, PCA
+              cluster scatter plots, per-prodi distribution, and student-level filtering.
+            </p>
+            <ul class="project-highlights">
+              <li>K-Means clustering &amp; PCA visualization (802+ student profiles)</li>
+              <li>Interactive Excel (.xlsx) upload &amp; cohort comparison</li>
+              <li>Python, Pandas, NumPy, Scikit-learn, Matplotlib &amp; Seaborn</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Other Projects Grid -->
+        <div class="projects-grid">
+
+          <article class="project-card reveal" style="--delay: 80ms;">
+            <div class="pill-group">
+              <span class="pill">FULL-STACK</span>
+              <span class="pill">OCT 2025 – JAN 2026</span>
+            </div>
+            <h4>Academic Information System Migration</h4>
+            <p>
+              Migrated web-based academic information system for Politeknik Astra, ensuring data
+              consistency, system stability, and clean database organization.
+            </p>
+            <span class="tech-line">C# • MySQL • Next.js • React</span>
+          </article>
+
+          <article class="project-card reveal" style="--delay: 0ms;">
+            <div class="pill-group">
+              <span class="pill">VR / 3D</span>
+              <span class="pill">SEP – OCT 2025</span>
+            </div>
+            <h4>VR Safety Training Application</h4>
+            <p>
+              Immersive VR application for IT Class safety training scenarios with interactive
+              simulation flow.
+            </p>
+            <span class="tech-line">Unity • C#</span>
+          </article>
+
+          <article class="project-card reveal" style="--delay: 80ms;">
+            <div class="pill-group">
+              <span class="pill">MACHINE LEARNING</span>
+              <span class="pill">FEB – OCT 2025</span>
+            </div>
+            <h4>Solar Power Prediction</h4>
+            <p>
+              Predictive machine learning model for renewable energy forecasting with Django web
+              integration.
+            </p>
+            <span class="tech-line">Python Django • Pandas • Scikit-learn • XGBoost</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Experience & Achievements -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">BACKGROUND</p>
+          <h2>Experience, Leadership &amp; Awards</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal" style="--delay: 0ms;">
+            <div>
+              <p class="eyebrow">WORK &amp; ORGANIZATION</p>
+              <h4>Indosky Tech Indonesia &amp; HIMMA RPL</h4>
+            </div>
+            <p class="card-copy">
+              Freelance Software Developer (Jan 2026 – Present) building absen.co.id, alongside
+              serving as Secretary of HIMMA RPL (2024 – Present) and General Coordinator of
+              ASTRAtech Anniversary &amp; Hackathon 2026.
+            </p>
+          </article>
+
+          <article class="testimonial-card reveal" style="--delay: 100ms;">
+            <div>
+              <p class="eyebrow">HONORS &amp; IPR</p>
+              <h4>Astra Scholarship &amp; Pilmapres 2026</h4>
+            </div>
+            <p class="card-copy">
+              Astra Scholarship Awardee (2024), Politeknik Astra Outstanding Student (Pilmapres)
+              2026 candidate, and holder of registered Intellectual Property Rights (HKI).
+            </p>
+          </article>
+
+          <article class="testimonial-card reveal" style="--delay: 200ms;">
+            <div>
+              <p class="eyebrow">CERTIFICATIONS</p>
+              <h4>Fortinet NSE 1–3 &amp; EF SET B2</h4>
+            </div>
+            <p class="card-copy">
+              Certified in Cybersecurity (Fortinet NSE 1, 2, 3), AI Literacy Fundamentals, and EF
+              SET English B2 Upper Intermediate.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contact CTA -->
+    <section class="section cta-section" id="contact">
+      <div class="container cta-box reveal">
+        <p class="eyebrow">LET'S COLLABORATE</p>
+        <h2>Open for Software Engineering &amp; Product Roles</h2>
+        <p class="cta-sub">
+          Surakarta / Cikarang, Indonesia • +62 878-9906-8372
+        </p>
+        <div class="contact-links">
+          <a href="mailto:drupadiginarisshantanu@gmail.com" class="spaced-cta">E m a i l &nbsp; M e</a>
+          <a href="https://www.linkedin.com/in/drupadiginarisshantanu" target="_blank" rel="noopener noreferrer" class="spaced-cta">L i n k e d I n</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <span>DRUPADI GINARIS SHANTANU</span>
+      <span>© 2026 PORTFOLIO</span>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Project Screenshots -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+    <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous image">&#8592;</button>
+    <img src="" alt="" id="lightboxImg" />
+    <button class="lightbox-nav next" id="lightboxNext" aria-label="Next image">&#8594;</button>
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
