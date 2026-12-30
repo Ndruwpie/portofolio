@@ -574,20 +574,24 @@ a { color: inherit; text-decoration: none; }
     padding-bottom: 84px;
     min-height: auto;
   }
-  .hero-split {
-    order: 1;
+  .hero-title {
+    max-width: 52%;
+    font-size: 1.95rem;
   }
   .hero-portrait {
-    order: 2;
-    position: relative;
-    top: auto;
-    right: auto;
-    margin-top: 28px;
-    width: 100%;
-    padding-left: 5vw;
+    position: absolute;
+    top: 162px;
+    right: 0;
+    margin-top: 0;
+    width: 46%;
+    padding-left: 0;
+  }
+  .portrait-frame {
+    padding: 8px 0 8px 8px;
   }
   .portrait-frame img {
-    height: 280px;
+    height: 175px;
+    object-position: center 20%;
   }
   .hero-split,
   .featured-project,
